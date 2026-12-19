@@ -1,17 +1,13 @@
-<!-- =========================================================
-     [占位区 #4] 深浅色本地打字机标题 SVG（后续放入 assets/branding/ 后可启用）：
-     <picture>
-       <source media="(prefers-color-scheme: dark)" srcset="assets/branding/title-dark.svg" />
-       <source media="(prefers-color-scheme: light)" srcset="assets/branding/title-light.svg" />
-       <img height="48" src="assets/branding/title-light.svg" alt="About 庄" />
-     </picture>
-     ========================================================= -->
-<img src="assets/branding/pack.png" width="120" align="right" alt="Mzhuangshao Logo" />
+<img src="assets/branding/pack.png" width="128" align="right" alt="Mzhuangshao Logo" />
 
-# About 庄
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/branding/title-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/branding/title-light.svg" />
+  <img height="50" src="assets/branding/title-light.svg" alt="About 庄" />
+</picture>
 
-> _M_ from **Minecraft**
-> And you can call me _庄少 庄庄 少少 阿庄_
+> _M_ from **Minecraft**<br />
+> And you can call me _庄少 · 庄庄 · 少少 · 阿庄_<br />
 > or _Annoying black neko_
 
 ---
@@ -45,8 +41,8 @@
 
 | Project                                                                     | Subtitle / What am I working for                                           |
 | --------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
-| **[Atlantis: Fire Beneath Water](https://github.com/Mzhuangshao/atlantis)** | [![Modrinth Downloads](https://img.shields.io/modrinth/dt/atlantis-firebeneathwater?style=flat&logo=modrinth&logoColor=white&label=Modrinth&color=00AF5C)](https://modrinth.com/datapack/atlantis-firebeneathwater) [![GitHub Stars](https://img.shields.io/github/stars/Mzhuangshao/atlantis?style=flat&logo=github&label=Stars)](https://github.com/Mzhuangshao/atlantis) Minecraft 经典水下生存主题数据包的高版本再制作。 |
-| **[百搭护眼](https://github.com/Mzhuangshao/mzhuangshao-block-grid)**       | [![Modrinth Downloads](https://img.shields.io/modrinth/dt/mzhuangshao-block-grid?style=flat&logo=modrinth&logoColor=white&label=Modrinth&color=00AF5C)](https://modrinth.com/resourcepack/mzhuangshao-block-grid) 兼顾视觉辨识度与长时间游玩舒适度的 Minecraft 网格护眼材质包。              |
+| **[Atlantis: Fire Beneath Water](https://github.com/Mzhuangshao/atlantis)** | [![Modrinth Downloads](https://img.shields.io/modrinth/dt/atlantis-firebeneathwater?style=flat&logo=modrinth&logoColor=white&label=Modrinth&color=00AF5C)](https://modrinth.com/datapack/atlantis-firebeneathwater) [![GitHub Stars](https://img.shields.io/github/stars/Mzhuangshao/atlantis?style=flat&logo=github&label=Stars)](https://github.com/Mzhuangshao/atlantis) <br />Minecraft 经典水下生存主题数据包的高版本再制作。 |
+| **[百搭护眼](https://github.com/Mzhuangshao/mzhuangshao-block-grid)**       | [![Modrinth Downloads](https://img.shields.io/modrinth/dt/mzhuangshao-block-grid?style=flat&logo=modrinth&logoColor=white&label=Modrinth&color=00AF5C)](https://modrinth.com/resourcepack/mzhuangshao-block-grid) <br />兼顾视觉辨识度与长时间游玩舒适度的 Minecraft 网格护眼材质包。              |
 
 
 ---

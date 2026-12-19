@@ -1,0 +1,197 @@
+[
+  {
+    "name": "c",
+    "label": "",
+    "message": "C",
+    "color": "A8B9CC",
+    "logo": "c",
+    "logoColor": "black"
+  },
+  {
+    "name": "cpp",
+    "label": "",
+    "message": "C++",
+    "color": "00599C",
+    "logo": "cplusplus",
+    "logoColor": "white"
+  },
+  {
+    "name": "python",
+    "label": "",
+    "message": "Python",
+    "color": "3776AB",
+    "logo": "python",
+    "logoColor": "white"
+  },
+  {
+    "name": "lua",
+    "label": "",
+    "message": "Lua",
+    "color": "2C2D72",
+    "logo": "lua",
+    "logoColor": "white"
+  },
+  {
+    "name": "mcfunction",
+    "label": "Minecraft",
+    "message": "mcfunction / Datapack",
+    "color": "3C8527",
+    "logo": "minecraft",
+    "logoColor": "",
+    "source": "custom"
+  },
+  {
+    "name": "windows",
+    "label": "",
+    "message": "Windows",
+    "color": "0078D6",
+    "logo": "windows11",
+    "logoColor": "white",
+    "source": "custom"
+  },
+  {
+    "name": "linux",
+    "label": "",
+    "message": "Linux",
+    "color": "FCC624",
+    "logo": "linux",
+    "logoColor": "black"
+  },
+  {
+    "name": "vscode",
+    "label": "",
+    "message": "VS Code",
+    "color": "007ACC",
+    "logo": "vsc",
+    "logoColor": "white",
+    "source": "custom"
+  },
+  {
+    "name": "keil-mdk",
+    "label": "",
+    "message": "Keil MDK",
+    "color": "0091BD",
+    "logo": "arm",
+    "logoColor": "white"
+  },
+  {
+    "name": "stm32cubemx",
+    "label": "",
+    "message": "STM32CubeMX",
+    "color": "03234B",
+    "logo": "stmicroelectronics",
+    "logoColor": "white"
+  },
+  {
+    "name": "cmake",
+    "label": "",
+    "message": "CMake",
+    "color": "064F8C",
+    "logo": "cmake",
+    "logoColor": "white"
+  },
+  {
+    "name": "git",
+    "label": "",
+    "message": "Git",
+    "color": "F05032",
+    "logo": "git",
+    "logoColor": "white"
+  },
+  {
+    "name": "github",
+    "label": "",
+    "message": "GitHub",
+    "color": "181717",
+    "logo": "github",
+    "logoColor": "white"
+  },
+  {
+    "name": "github-actions",
+    "label": "",
+    "message": "GitHub Actions",
+    "color": "2088FF",
+    "logo": "githubactions",
+    "logoColor": "white"
+  },
+  {
+    "name": "antigravity",
+    "label": "",
+    "message": "Antigravity",
+    "color": "4285F4",
+    "logo": "googlegemini",
+    "logoColor": "white"
+  },
+  {
+    "name": "deepseek-harness",
+    "label": "",
+    "message": "DeepSeek Harness",
+    "color": "4D6BFE",
+    "logo": "deepseek",
+    "logoColor": "white"
+  },
+  {
+    "name": "stm32",
+    "label": "",
+    "message": "STM32",
+    "color": "03234B",
+    "logo": "stmicroelectronics",
+    "logoColor": "white"
+  },
+  {
+    "name": "stc15",
+    "label": "MCU",
+    "message": "STC15 / 51",
+    "color": "1F6FEB",
+    "logo": "",
+    "logoColor": ""
+  },
+  {
+    "name": "esp8266",
+    "label": "",
+    "message": "ESP8266",
+    "color": "E7352C",
+    "logo": "espressif",
+    "logoColor": "white"
+  },
+  {
+    "name": "esp32",
+    "label": "",
+    "message": "ESP32",
+    "color": "E7352C",
+    "logo": "espressif",
+    "logoColor": "white"
+  },
+  {
+    "name": "arm-cortex-m",
+    "label": "",
+    "message": "ARM Cortex-M",
+    "color": "0091BD",
+    "logo": "arm",
+    "logoColor": "white"
+  },
+  {
+    "name": "arduino",
+    "label": "",
+    "message": "Arduino",
+    "color": "00878F",
+    "logo": "arduino",
+    "logoColor": "white"
+  },
+  {
+    "name": "easyeda",
+    "label": "",
+    "message": "立创 EDA / EasyEDA",
+    "color": "5396E2",
+    "logo": "easyeda",
+    "logoColor": "white"
+  },
+  {
+    "name": "kicad",
+    "label": "",
+    "message": "KiCad",
+    "color": "314CB0",
+    "logo": "kicad",
+    "logoColor": "white"
+  }
+]

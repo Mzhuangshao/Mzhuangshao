@@ -37,22 +37,22 @@
 
 ## 🛠️ 代表项目
 
-| Project                                                                     | Subtitle / What am I working for               |
+| Project | Subtitle / What am I working for  |
 | --- | --- |
 | **[Atlantis: Fire Beneath Water](https://github.com/Mzhuangshao/atlantis)** | [![Modrinth Downloads](https://img.shields.io/modrinth/dt/atlantis-firebeneathwater?style=flat&logo=modrinth&logoColor=white&label=Modrinth&color=00AF5C)](https://modrinth.com/datapack/atlantis-firebeneathwater) [![GitHub Stars](https://img.shields.io/github/stars/Mzhuangshao/atlantis?style=flat&logo=github&label=Stars)](https://github.com/Mzhuangshao/atlantis) <br />Minecraft 经典水下生存主题数据包的高版本再制作。 |
 | **[百搭护眼](https://github.com/Mzhuangshao/mzhuangshao-block-grid)**       | [![Modrinth Downloads](https://img.shields.io/modrinth/dt/mzhuangshao-block-grid?style=flat&logo=modrinth&logoColor=white&label=Modrinth&color=00AF5C)](https://modrinth.com/resourcepack/mzhuangshao-block-grid) <br />兼顾视觉辨识度与长时间游玩舒适度的 Minecraft 网格护眼材质包。                                                                                                                                              |
 
 ### ⛏ Minecraft and a lot / 我与我的世界
 
-| 服务器 Server / Project    | 头衔 Title                                        |
+| Server / Project    | Title                                             |
 | -------------------------- | ------------------------------------------------- |
-| BRIDGERS Union Project     | EX. Community Management                          |
+| BRIDGERS Union             | EX. Community Management                          |
 | FreedomZone Server         | **Member** / EX. Management / EX. Technical Staff |
 | DreamRealmsCraft Server    | **Member**                                        |
-| The-Cat-Town-Craft Server  | **Member**                                        |
+| The Cat Town Craft         | **Friend / Member**                               |
 | Cloud Town Exquisite Craft | **Friend / Member**                               |
 | 火弦月舰长会员服           | EX. Technical Staff / EX. Member                  |
-| UBB                        | EX. Member                                        |
+| UBB 骗赞服                 | EX. Member                                        |
 | TIS TrinityUnion           | EX. Member                                        |
 | MCMOD[.]CN                 | EX. Wiki Editor                                   |
 | moegirl[.]org              | EX. Wiki Editor                                   |

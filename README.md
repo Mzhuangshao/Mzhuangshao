@@ -44,11 +44,12 @@
 
 ### ⛏ Minecraft and a lot / 我与我的世界
 
-| Server / Project    | Title                                             |
+| Server / Project           | Title                                             |
 | -------------------------- | ------------------------------------------------- |
 | BRIDGERS Union             | EX. Community Management                          |
 | FreedomZone Server         | **Member** / EX. Management / EX. Technical Staff |
 | DreamRealmsCraft Server    | **Member**                                        |
+| ALLIGATORZONE 鳄鱼服       | **Member**                                        |
 | The Cat Town Craft         | **Friend / Member**                               |
 | Cloud Town Exquisite Craft | **Friend / Member**                               |
 | 火弦月舰长会员服           | EX. Technical Staff / EX. Member                  |
